@@ -121,4 +121,4 @@
 :HL["/foodtimer/_next/static/media/fe0dca5bb0e09ae7-s.p.27k-b6yx9vbaq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/foodtimer/_next/static/media/ff030ea67b94e8be-s.p.1q3ll38rib68-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"Ma9czLH7heGJhrax89_ZJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"q1bBUaZhzYqgLvp3hbdGv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
