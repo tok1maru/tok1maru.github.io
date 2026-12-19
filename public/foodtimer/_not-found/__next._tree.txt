@@ -1,5 +1,5 @@
 :HL["/foodtimer/_next/static/chunks/2ml0m7--7_t8i.css","style"]
-:HL["/foodtimer/_next/static/chunks/0oasksetvj_m7.css","style"]
+:HL["/foodtimer/_next/static/chunks/0w6d_8zfv2r4k.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"_VhR37j7Rv2bbWBlv_dFa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dogATXbMl9P4daqxsIquH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
