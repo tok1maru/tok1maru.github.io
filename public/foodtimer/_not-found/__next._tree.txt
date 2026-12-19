@@ -2,4 +2,4 @@
 :HL["/foodtimer/_next/static/chunks/42k53f-4kkawi.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"z0_aK-8Yr_JYu20VVjt1N","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ScXQhwYJt_-ANMDfbv-lP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
